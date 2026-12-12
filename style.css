@@ -79,19 +79,18 @@ button:disabled { opacity: 0.45; cursor: not-allowed; }
 }
 .cell.void { background: transparent; }
 .cell.anchor {
-  background: #1e2430;
-  color: #94a3b8;
-  border: 1px solid #333c4f;
+  background: repeating-linear-gradient(45deg, #1a202c, #1a202c 5px, #232b3b 5px, #232b3b 10px);
+  color: #cbd5e1;
+  border: 2px solid #475569;
+  border-radius: 3px;
 }
 .cell.anchor.word-valid {
-  background: #134e31;
-  border: 1px solid #00b853;
-  color: #86efac;
+  border-color: #00e676;
+  color: #6ee7b7;
 }
 .cell.anchor.word-invalid {
-  background: #471a1a;
-  border: 1px solid #e53935;
-  color: #fca5a5;
+  border-color: #ff5252;
+  color: #fda4af;
 }
 .cell.slot {
   background: #181d28;
