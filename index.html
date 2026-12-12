@@ -1,0 +1,35 @@
+<!DOCTYPE html>
+<html lang="sl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, user-scalable=no">
+  <title>Besedni Mozaik</title>
+  <link rel="manifest" href="./manifest.json">
+  <link rel="stylesheet" href="./style.css?v=7">
+</head>
+<body>
+  <div id="hud">
+    <div class="hud-stats">
+      <span>Stopnja: <select id="levelSelect" aria-label="Izberi stopnjo"></select></span>
+      <span>Rešeno: <strong id="solvedCount">0</strong></span>
+      <span class="gold">Točke: <strong id="points">30</strong></span>
+    </div>
+    <div class="hud-actions">
+      <button type="button" id="hintBtn">Namig (-15 t.)</button>
+      <button type="button" id="newBtn">Nova plošča</button>
+      <button type="button" id="installBtn" hidden>Namesti</button>
+    </div>
+  </div>
+  <div id="boardWrap"><div id="board"></div></div>
+  <div id="statusBanner" hidden></div>
+  <div id="rack"></div>
+  <script src="./slo_crossword_words.js"></script>
+  <script src="./game.js?v=3"></script>
+  <script>
+    if ('serviceWorker' in navigator) {
+      navigator.serviceWorker.register('./sw.js');
+      navigator.serviceWorker.addEventListener('controllerchange', () => location.reload());
+    }
+  </script>
+</body>
+</html>
