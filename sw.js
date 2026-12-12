@@ -1,5 +1,5 @@
-const CACHE = "besedni-mozaik-v1";
-const ASSETS = ["./", "./index.html", "./style.css?v=3", "./game.js?v=3", "./slo_crossword_words.js", "./manifest.json", "./icon-192.png", "./icon-512.png"];
+const CACHE = "besedni-mozaik-v2";
+const ASSETS = ["./", "./index.html", "./style.css?v=4", "./game.js?v=3", "./slo_crossword_words.js", "./manifest.json", "./icon-192.png", "./icon-512.png"];
 self.addEventListener("install", e => {
   self.skipWaiting();
   e.waitUntil(caches.open(CACHE).then(c => c.addAll(ASSETS)));
