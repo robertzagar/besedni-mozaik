@@ -84,13 +84,25 @@ button:disabled { opacity: 0.45; cursor: not-allowed; }
   border: 2px solid #475569;
   border-radius: 3px;
 }
+.cell.anchor::before {
+  content: "";
+  position: absolute;
+  top: 3px;
+  right: 3px;
+  width: 4px;
+  height: 4px;
+  border-radius: 50%;
+  background: #64748b;
+}
 .cell.anchor.word-valid {
-  border-color: #00e676;
-  color: #6ee7b7;
+  background: repeating-linear-gradient(45deg, #0f291e, #0f291e 5px, #153829 5px, #153829 10px) !important;
+  border-color: #00e676 !important;
+  color: #6ee7b7 !important;
 }
 .cell.anchor.word-invalid {
-  border-color: #ff5252;
-  color: #fda4af;
+  background: repeating-linear-gradient(45deg, #2a1519, #2a1519 5px, #381c21 5px, #381c21 10px) !important;
+  border-color: #ff5252 !important;
+  color: #fda4af !important;
 }
 .cell.slot {
   background: #181d28;
